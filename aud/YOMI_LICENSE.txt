@@ -1,0 +1,16 @@
+yomi.bin（読み上げ用の読み辞書）について
+
+このファイルは、次のデータから作ったものです（mm/tools/mkyomi.py で変換。読みの選択と、動詞・形容詞の活用形の展開をしています）。
+
+  - JMdict（JMdict_e、2026-11-29 取得）
+  - KANJIDIC2（kanjidic2.xml、2026-11-29 取得）
+
+どちらも Electronic Dictionary Research and Development Group（EDRDG）の著作物で、
+Creative Commons Attribution-ShareAlike 4.0 International（CC BY-SA 4.0）で提供されています。
+  https://www.edrdg.org/edrdg/licence.html
+  https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project
+  https://www.edrdg.org/wiki/index.php/KANJIDIC_Project
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+yomi.bin も CC BY-SA 4.0 で提供します。プログラム（brainai_mm.exe）は yomi.bin を実行時に読むだけで、
+このライセンスはプログラムには及びません。
