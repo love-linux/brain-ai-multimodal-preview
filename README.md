@@ -25,3 +25,8 @@ Sharp Brain（電子辞書）実機で動く日本語マルチモーダルのプ
 ## Source policy
 
 The models (weights) are open under CC BY-SA 4.0. The brain-ai application itself is closed-source and distributed as binaries only.
+
+## コミュニティ
+
+Discord サーバ「brainAI / Edge AI Lab」で実機報告と技術話をしています。
+招待リンク: https://discord.gg/NRrf4Xuh
