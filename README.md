@@ -29,4 +29,4 @@ The models (weights) are open under CC BY-SA 4.0. The brain-ai application itsel
 ## コミュニティ
 
 Discord サーバ「brainAI / Edge AI Lab」で実機報告と技術話をしています。
-招待リンク: https://discord.gg/NRrf4Xuh
+招待リンク: https://discord.gg/JPmgAsJn
